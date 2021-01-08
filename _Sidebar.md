@@ -6,10 +6,18 @@
     * [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause())
     * [ams:resume()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:resume())
   * ams.core.dref_mgr
+    * ams:create_dref()
+    * ams:create_command()
+    * ams:map_dref()
+    * ams:encapsulate()
   * ams.core.wm
+    * ams:register_window()
   * ams.core.for_loop
+    * ams:for_loop()
   * ams.core.spc
+    * ams:spc()
   * ams.core.procs_mon
+    * ams:proc_mon()
 * ams.SDK
 * ams.lua_extended
 * ams.utils
