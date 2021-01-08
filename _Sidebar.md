@@ -19,7 +19,17 @@
   * ams.core.procs_mon
     * ams:proc_mon()
 * ams.SDK
+  * ams.SDK.XPML
+  * ams.SDK.scenery
+  * ams.SDK.map
+  * ams.SDK.datarefs
+  * ams.SDK.AIplanes
+  * ams.SDK.menus
 * ams.lua_extended
-* ams.utils
+  * ams.lua_extended.math
+  * ams.lua_extended.strings
 * ams.carillon
+  * ams.carillon.carillon
+* ams.utils
+  * ams.utils.tts
 * ams.ext
