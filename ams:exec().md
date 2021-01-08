@@ -18,6 +18,9 @@ It returns the pointer to the _task object_ created and the task's number in the
 * `<taks_object>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
 * `<task_number>` - the task's unique identification number.
 
+## REQUIRE
+
+`require('ams')`
 
 ## EXAMPLES
 
@@ -30,4 +33,40 @@ local function my_funct(self)
 end
 
 local my_task = ams:exec(my_funct, "My Test Function")
+```
+
+```lua
+require('ams')
+
+local function my_funct(self)
+	print("Hello world.")
+	self:kill()
+end
+
+local function repetitive_task(self)
+ 	-- the following task will be executed every second, unless it's killed
+	ams:exec(my_funct, "My Test Function", ams.C.OFTEN_LOOP)
+end
+
+-- the task will be executed every 10 seconds
+ams:exec(repetitive_task, "My Neverending Loop", ams.C.SOMETIMES_LOOP)
+```
+
+```lua
+require('ams')
+
+local function my_counter(self)
+	if self.parm == 0 then
+		print("Let's Start.")
+	elseif self.parm == 10 then
+		print("Ten.")
+	elseif self.parm == 20 then
+		print("Twenty.")
+	elseif self.parm > 30 then
+		self.kill()
+	end
+	self.parm = self.parm + 1
+end
+
+ams:exec(my_counter, "My Counter is counting...", ams.C.OFTEN_LOOP, 0)
 ```
