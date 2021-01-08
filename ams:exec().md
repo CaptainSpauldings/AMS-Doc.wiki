@@ -70,3 +70,27 @@ end
 
 ams:exec(my_counter, "My Counter is counting...", ams.C.OFTEN_LOOP, 0)
 ```
+
+```lua
+require('ams')
+
+function slave_process(self)
+	print("Hello World!")
+end
+
+function master_process(self)
+	if self.parm == 10 then
+		self.slave:pause()
+	elseif self.parm == 20 then
+		self.slave:resume()
+	elseif self.parm > 30 then
+		self.slave:kill()
+		self:kill()
+	end
+	self.parm = self.parm + 1
+end
+
+local slave = ams:exec(slave_process, "Slave process", ams.C.FRAME_LOOP)
+local master = ams:exec(master_process, "Master process", ams.C.OFTEN_LOOP, 0)
+master.slave = slave
+```
