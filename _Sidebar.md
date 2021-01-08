@@ -16,8 +16,8 @@
     * ams:for_loop()
   * ams.core.spc
     * ams:spc()
-  * ams.core.procs_mon
-    * ams:proc_mon()
+  * [ams.core.procs_mon](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.procs_mon)
+    * ams:procs_mon()
 ### **ams.SDK**
   * ams.SDK.XPML
   * ams.SDK.scenery
