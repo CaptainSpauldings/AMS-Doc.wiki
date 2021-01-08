@@ -18,9 +18,9 @@ It returns the pointer to the _task object_ created and the task's number in the
 * `<taks_object>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
 * `<task_number>` - the task's unique identification number.
 
-## REQUIRE
+### REQUIRE
 
-`require('ams')`
+* `require('ams')`
 
 ## EXAMPLES
 
