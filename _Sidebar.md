@@ -1,4 +1,4 @@
-[AMS](https://github.com/CaptainSpauldings/AMS-Doc/wiki/AMS---Advance-Management-System-for-FlyWithLua)
+[AMS](https://github.com/CaptainSpauldings/AMS-Doc/wiki)
 > [ams.core.kernel](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel)
 > > [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec())
 > > [ams:kill()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:kill())
