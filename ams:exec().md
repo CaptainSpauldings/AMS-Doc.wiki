@@ -14,6 +14,6 @@ It returns the pointer to the _task object_ created and the task's number in the
 * `[<opt_param>]` - optional, custom data to by used in the _function_ body.
 
 ### RETURNS
-* `<taks_object>` - a pointer to the _task object_;
+* `<taks_object>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
 * `<task_number>` - the task's unique identification number.
 
