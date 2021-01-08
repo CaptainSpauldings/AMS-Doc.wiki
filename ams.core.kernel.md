@@ -35,3 +35,17 @@ Nothing.
 
 Initializes the a global array called '`ams`' which contains all the data and the methods for the kernel handling.
 It returns a pointer to the internal data structure, `<core>`, which is used by other modules to expands the kernel's functionalities.
+
+
+## EXAMPLES
+
+```lua
+require('ams')
+
+local function my_funct(self)
+	print("Hello world.")
+	self:kill()
+end
+
+local my_task = ams:exec(my_funct, "My Test Function")
+```
