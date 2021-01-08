@@ -27,19 +27,3 @@ It also provides variable with general informations about the package:
 
 Initializes the a global array called '`ams`' which contains all the data and the methods for the kernel handling.
 It returns a pointer to the internal data structure, `<core>`, which is used by other modules to expands the kernel's functionalities.
-
-
-
-
-
-# ams:exec()
-
-### SYNTAX
-`<task_object>, <task_number> = ams:exec(<function_to_call>, <task_description>, [<loop_queue>], [<opt_param>])`
-
-
-`ams:kill(<task_number>)`
-
-`ams:pause(<task_number>)`
-
-`ams:resume(<task_number>)`
