@@ -3,7 +3,7 @@
 The kernel contains the core functions needed to execute and handle the background tasks.
 
 Provides the following public functions:
-* `[ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec())` - creates a task object to execute a function in background.
+* [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec()) - creates a task object to execute a function in background.
 * `ams:kill()` - kills an existing task.
 * `ams:pause()` - pauses a running task, putting it in 'sleep' status.
 * `ams:resume()` - resumes sleeping task.
