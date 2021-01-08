@@ -3,6 +3,7 @@
 This function creates a task to run a given _function_ and inserts it in the kernel scheduler, handled by the kernel process.
 It returns the pointer to the _task object_ created and the task's number in the scheduler.
 
+
 ## SYNTAX
 
 `local <task_object>, <task_number> = ams:exec(<function_to_call>, <task_description>, [<loop_queue>], [<opt_param>])`
@@ -17,3 +18,16 @@ It returns the pointer to the _task object_ created and the task's number in the
 * `<taks_object>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
 * `<task_number>` - the task's unique identification number.
 
+
+## EXAMPLES
+
+```lua
+require('ams')
+
+local function my_funct(self)
+	print("Hello world.")
+	self:kill()
+end
+
+local my_task = ams:exec(my_funct, "My Test Function")
+```
