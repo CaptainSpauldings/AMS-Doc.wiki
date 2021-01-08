@@ -1,14 +1,19 @@
+## DESCRIPTION
+
+This function creates a task to run a given _function_ and inserts it in the kernel scheduler, handled by the kernel process.
+It returns the pointer to the _task object_ created and the task's number in the scheduler.
+
 ## SYNTAX
 
 `local <task_object>, <task_number> = ams:exec(<function_to_call>, <task_description>, [<loop_queue>], [<opt_param>])`
 
-Where:
-* `<funtion_to_call>` - the pointer to the function that will be called at each iteration;
+### PARAMETERS
+* `<funtion_to_call>` - the pointer to the _function_ that will be called at each iteration;
 * `<task_description>` - a string containing the name that will appear in the status informations;
-* `<loop_queue>` - the background loop where the task should be inserted, it defaults to `ams.C.FRAME_LOOP`; (see [ams.core.kernel](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel))
-* `<opt_param>` - optional parameter that can be used by the function called.
+* `[<loop_queue>]` - optional, the background loop where the task should be inserted, it defaults to `ams.C.FRAME_LOOP`; (see [ams.core.kernel](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides))
+* `[<opt_param>]` - optional, custom data to by used in the _function_ body.
 
-Returns:
-* `<taks_object>` - a pointer to the task object;
+### RETURNS
+* `<taks_object>` - a pointer to the _task object_;
 * `<task_number>` - the task's unique identification number.
 
