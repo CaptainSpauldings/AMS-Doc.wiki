@@ -4,9 +4,9 @@ The kernel contains the core functions needed to execute and handle the backgrou
 
 Provides the following public functions:
 * [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec()) - creates a task object to execute a function in background.
-* `ams:kill()` - kills an existing task.
-* `ams:pause()` - pauses a running task, putting it in 'sleep' status.
-* `ams:resume()` - resumes sleeping task.
+* [ams:kill()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:kill()) - kills an existing task.
+* [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause()) - pauses a running task, putting it in 'sleep' status.
+* [ams:resume()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:resume()) - resumes sleeping task.
 
 Provides the following variables which are intended as constants:
 * `ams.C.FRAME_LOOP`
