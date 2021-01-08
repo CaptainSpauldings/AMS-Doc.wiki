@@ -1,5 +1,5 @@
 [AMS](https://github.com/CaptainSpauldings/AMS-Doc/wiki)
-* ams.core
+* **ams.core**
   * [ams.core.kernel](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel)
     * [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec())
     * [ams:kill()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:kill())
@@ -18,18 +18,18 @@
     * ams:spc()
   * ams.core.procs_mon
     * ams:proc_mon()
-* ams.SDK
+* **ams.SDK**
   * ams.SDK.XPML
   * ams.SDK.scenery
   * ams.SDK.map
   * ams.SDK.datarefs
   * ams.SDK.AIplanes
   * ams.SDK.menus
-* ams.lua_extended
+* **ams.lua_extended**
   * ams.lua_extended.math
   * ams.lua_extended.strings
-* ams.carillon
+* **ams.carillon**
   * ams.carillon.carillon
-* ams.utils
+* **ams.utils**
   * ams.utils.tts
-* ams.ext
+* **ams.ext**
