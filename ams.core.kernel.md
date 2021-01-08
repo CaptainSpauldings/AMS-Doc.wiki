@@ -2,6 +2,8 @@
 
 The kernel contains the core functions needed to execute and handle the background tasks.
 
+### PROVIDES
+
 Provides the following public functions:
 * [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec()) - creates a task object to execute a function in background.
 * [ams:kill()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:kill()) - kills an existing task.
@@ -20,6 +22,9 @@ It also provides variable with general informations about the package:
 * `ams.version` - contains the actual version of AMS
 * `ams.stage` - a string that indicates the current development stage
 
+### REQUIREMENTS
+
+None.
 
 ### USAGE
 
