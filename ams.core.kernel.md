@@ -2,11 +2,34 @@
 
 The kernel contains the core functions needed to execute and handle the background tasks.
 
-It provides the following public funtions:
+Provides the following public functions:
 * `ams:exec()` - creates a task object to execute a function in background.
 * `ams:kill()` - kills an existing task.
 * `ams:pause()` - pauses a running task, putting it in 'sleep' status.
 * `ams:resume()` - resumes sleeping task.
+
+Provides the following variables which are intended as constants:
+* `ams.C.FRAME_LOOP`
+* `ams.C.DRAW_LOOP`
+* `ams.C.OFTEN_LOOP`
+* `ams.C.SOMETIMES_LOOP`
+* `ams.C.GUI_LOOP`
+* `ams.C.EXIT_LOOP`
+
+It also provides variable with general informations about the package:
+* `ams.version` - contains the actual version of AMS
+* `ams.stage` - a string that indicates the current development stage
+
+
+### USAGE
+
+`local <core> = require('ams.core.kernel')`
+
+Initializes the a global array called '`ams`' which contains all the data and the methods for the kernel handling.
+It returns a pointer to the internal data structure, `<core>`, which is used by other modules to expands the kernel's functionalities.
+
+
+
 
 
 # ams:exec()
