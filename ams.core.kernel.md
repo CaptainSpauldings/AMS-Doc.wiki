@@ -1,8 +1,9 @@
-### DESCRIPTION
+## DESCRIPTION
 
 The kernel contains the core functions needed to execute and handle the background tasks.
 
-### PROVIDES
+
+## PROVIDES
 
 Provides the following public functions:
 * [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec()) - creates a task object to execute a function in background.
@@ -22,11 +23,13 @@ It also provides variable with general informations about the package:
 * `ams.version` - contains the actual version of AMS
 * `ams.stage` - a string that indicates the current development stage
 
-### REQUIREMENTS
 
-None.
+## REQUIRES
 
-### USAGE
+Nothing.
+
+
+## USAGE
 
 `local <core> = require('ams.core.kernel')`
 
