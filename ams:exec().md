@@ -6,7 +6,7 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 
 ## SYNTAX
 
-`local <task_object>, <task_number> = ams:exec(<function_to_call>, <task_description>, [<loop_queue>], [<opt_param>])`
+`<task_object>, <task_number> = ams:exec(<function_to_call>, <task_description>, [<loop_queue>], [<opt_param>])`
 
 ### PARAMETERS
 * `<funtion_to_call>` - the pointer to the _function_ that will be called at each iteration;
