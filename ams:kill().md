@@ -24,11 +24,11 @@ None.
 ```lua
 require('ams')
 
-function my_funct(self)
+local function my_funct(self)
 	print("Hello World!")
 end
 
-function my_other_funct(self)
+local function my_other_funct(self)
 	if self.parm.count > 0 then
 		self.parm.count = self.parm.count - 1
 		return
