@@ -1,11 +1,17 @@
-## DESCRIPTION
+### DESCRIPTION
 
-The kernel contains the core functions needed to execute and handle the background tasks.
+The kernel contains the core methods and functions needed to execute and handle the background tasks.
 
+### USAGE
+
+`local <core> = require('ams.core.kernel')`
+
+Initializes the a global array called '`ams`' which contains all the data and the methods for the kernel handling.
+It returns a pointer to the internal data structure, `<core>`, which is used by other modules to expands the kernel's functionalities.
 
 ## PROVIDES
 
-Provides the following public functions:
+Provides the following public methods:
 * [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec()) - creates a task object to execute a function in background.
 * [ams:kill()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:kill()) - kills an existing task.
 * [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause()) - pauses a running task, putting it in 'sleep' status.
@@ -23,16 +29,9 @@ It also provides variable with general informations about the package:
 * `ams.version` - contains the actual version of AMS
 * `ams.stage` - a string that indicates the current development stage
 
+## RETURN
+* `<core>` - a pointer to the internal data structure
 
 ## REQUIRES
 
 Nothing.
-
-
-## USAGE
-
-`local <core> = require('ams.core.kernel')`
-
-Initializes the a global array called '`ams`' which contains all the data and the methods for the kernel handling.
-It returns a pointer to the internal data structure, `<core>`, which is used by other modules to expands the kernel's functionalities.
-
