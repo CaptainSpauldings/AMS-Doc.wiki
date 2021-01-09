@@ -31,7 +31,7 @@ It also provides variable with general informations about the package:
 
 ### RETURNS
 
-* `<core>` - a pointer to the internal data structure
+* `<core>` - array pointer to the internal data structure
 
 ### REQUIRES
 
