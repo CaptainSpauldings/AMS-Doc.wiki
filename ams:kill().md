@@ -1,6 +1,6 @@
 ## DESCRIPTION
 
-This method kills the task referenced by the given <task_ID> and frees it from the scheduler.
+This method kills the task referenced by the given _<task_ID>_ and frees it from the scheduler.
 
 
 ## SYNTAX
