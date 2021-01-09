@@ -59,7 +59,7 @@ local function my_funct(self)
 end
 
 local function repetitive_task(self)
- 	-- the following task will be executed every second, unless it's killed
+ 	-- the following task will be executed every second, unless killed
 	ams:exec(my_funct, "My Test Function", ams.C.OFTEN_LOOP)
 end
 
@@ -89,11 +89,11 @@ ams:exec(my_counter, "My Counter is counting...", ams.C.OFTEN_LOOP, 0)
 ```lua
 require('ams')
 
-function slave_process(self)
+local function slave_process(self)
 	print("Hello World!")
 end
 
-function master_process(self)
+local function master_process(self)
 	if self.parm.count == 10 then
 		self.parm.slave:pause()
 	elseif self.parm.count == 20 then
