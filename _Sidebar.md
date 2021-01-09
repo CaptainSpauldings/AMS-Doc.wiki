@@ -6,7 +6,7 @@
     * [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause())
     * [ams:resume()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:resume())
     * [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task)
-  * ams.core.dref_mgr
+  * [ams.core.dref_mgr](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.dref_mgr)
     * ams:create_dref()
     * ams:create_command()
     * ams:map_dref()
