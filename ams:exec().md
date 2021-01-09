@@ -79,18 +79,17 @@ function slave_process(self)
 end
 
 function master_process(self)
-	if self.parm == 10 then
-		self.slave:pause()
-	elseif self.parm == 20 then
-		self.slave:resume()
-	elseif self.parm > 30 then
-		self.slave:kill()
+	if self.parm.count == 10 then
+		self.parm.slave:pause()
+	elseif self.parm.count == 20 then
+		self.parm.slave:resume()
+	elseif self.parm.count > 30 then
+		self.parm.slave:kill()
 		self:kill()
 	end
-	self.parm = self.parm + 1
+	self.parm.count = self.parm.count + 1
 end
 
 local slave = ams:exec(slave_process, "Slave process", ams.C.FRAME_LOOP)
-local master = ams:exec(master_process, "Master process", ams.C.OFTEN_LOOP, 0)
-master.slave = slave
+local master = ams:exec(master_process, "Master process", ams.C.OFTEN_LOOP, {count = 0, slave = slave})
 ```
