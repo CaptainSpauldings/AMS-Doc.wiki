@@ -4,7 +4,7 @@ The kernel contains the core methods and functions needed to execute and handle 
 
 ## USAGE
 
-`local <core> = require('ams.core.kernel')`
+`<core> = require('ams.core.kernel')`
 
 Initializes the a global class '`ams`' which contains all the data and the methods for the kernel handling.
 It returns a pointer to the internal data structure, `<core>`, used to expands the kernel's functionalities.
