@@ -1,6 +1,7 @@
 # Adavanced Management System
 
 [Source code](https://github.com/CaptainSpauldings/AMS)
+[Discussion](https://github.com/orgs/CaptainSpauldings/teams/amsdevteam)
 
 ### INTRODUCTION
 
