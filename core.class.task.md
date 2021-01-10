@@ -12,7 +12,7 @@ The _task class_ is used by the kernel scheduler to manage the background proces
 | hi_priority | _method_ | public |
 | low_priority | _method_ | public |
 | set_queue | _method_ | public |
-| set_parms | _method_ | public |
+| set_parm | _method_ | public |
 | parm | _variable_ | public |
 | | | |
 | funct | _function_ptr_ | private |
