@@ -61,4 +61,4 @@ SmartFlying defines the following functions:
 * [AMS Scripts Repository](https://github.com/CaptainSpauldings/AMS/tree/main/scripts)
 * [Script's Lua code](https://github.com/CaptainSpauldings/AMS/blob/main/scripts/SmartFlying.lua)
 * ['smartcopilot.cfg' for SmartFlying](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)
-* [SmartFlying Dataflow](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
+* [SmartFlying Dataflow SVG file](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
