@@ -34,3 +34,8 @@
 ### **ams.utils**
   * ams.utils.tts
 ### **ams.ext**
+  * strings
+  * math
+
+# AMS Scripts
+### SmartFlying.lua
