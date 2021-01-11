@@ -9,9 +9,11 @@ Install the script in FWL's Scripts folder and make sure to have AMS in your Mod
 Smartflying has been tested with version 1.3 of AMS.
 
 
-## HOW IT WORKS
+## STRUCTURE ORGANIZATION
 
 The entire data structure that SmartFlying uses is collected in one single Lua table that contains also all the functions.
+
+### DATA STRUCTURE
 
 The structure is organized following standard guidelines of AMS scripts (see >wiki page needed<):
 ```lua
@@ -38,4 +40,12 @@ smartfly = {					-- **General variables**
 	},
 }
 ```
+
+### FUNCTIONS
+
+SmartFliing defines the following functions:
+  * `smartfly.init()` - to initialize all the data-structures; it's run automatically by `smartfly.loop.idle()`.
+  * `smartfly.release_all()` - to release the controlled AI-Planes once the formation flying session is terminated.
+  * `smartfly.loop.idle()` - the idle loop, waiting for SmartCopilot to establish a connection.
+  * `smartfly.loop.update_all()` - the active loop that syncronizes all the data, once SmartCopilot had established a valid connection.
 
