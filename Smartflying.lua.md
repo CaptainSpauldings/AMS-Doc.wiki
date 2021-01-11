@@ -16,7 +16,7 @@ The entire data structure that SmartFlying uses is collected in one single Lua t
 
 ### DATA STRUCTURE
 
-The structure is organized following standard guidelines of AMS scripts (see >wiki page needed<):
+The structure is organized following the standard guidelines for AMS scripts (see >wiki page needed<):
 ```lua
 smartfly = {					-- **General variables**
 	version,				-- current version of SmartFlying.lua
