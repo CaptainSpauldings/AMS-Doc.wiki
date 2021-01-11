@@ -39,4 +39,3 @@
 
 # AMS Scripts
 ### [SmartFlying.lua](https://github.com/CaptainSpauldings/AMS-Doc/wiki/SmartFlying.lua)
-An hack to use SmartCopilot for formation flying.
