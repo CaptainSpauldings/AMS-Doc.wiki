@@ -1,6 +1,6 @@
 ## DESCRIPTION
 
-SmartFlying is an hack to make possible formation flying using SmartCopilot. In order for it to works, it's needed version **3.1.4-b1** which has been modified for this purpose.
+SmartFlying is an hack to make possible formation flying using SmartCopilot. In order for it to works, **SmartCopilot** version **3.1.4-b1** is needed, because this version has been modified for this purpose.
 
 
 ## USAGE
@@ -62,3 +62,4 @@ SmartFlying defines the following functions:
 * [Script's Lua code](https://github.com/CaptainSpauldings/AMS/blob/main/scripts/SmartFlying.lua)
 * ['smartcopilot.cfg' for SmartFlying](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)
 * [SmartFlying Dataflow SVG file](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
+* [SmartCopilot Home Page](https://sky4crew.com/smartcopilot/)
