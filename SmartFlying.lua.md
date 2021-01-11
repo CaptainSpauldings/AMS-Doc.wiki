@@ -57,7 +57,7 @@ SmartFlying defines the following functions:
 
 ### BUGS
 
-There is an error in the handling of the local position datarefs. An issue has been open for this [Issue #4](https://github.com/CaptainSpauldings/AMS/issues/4).
+There is an error in the handling of the local position datarefs. An issue has been open for this [[issue #4](https://github.com/CaptainSpauldings/AMS/issues/4)].
 
 ### LINKS
 
