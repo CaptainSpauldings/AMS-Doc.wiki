@@ -53,10 +53,8 @@ SmartFlying defines the following functions:
 ## DATAFLOW
 
 ![SmartFlying Dataflow](https://github.com/CaptainSpauldings/AMS-Doc/blob/main/Scripts/SmartFlying/SmartFlying%20Dataflow.png)
-To get a larger image, right-click and open the above image in a new tab.
-
-You can download the version of this chart in
-* SVG format: ['SmartFlying Dataflow.svg'](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg))
+To get a larger image, right-click and open the above image in a new tab. Otherwise you can download the version of this chart in
+* SVG format: ['SmartFlying Dataflow.svg'](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
 * PDF format: ['SmartFlying Dataflow.pdf'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow.pdf)
 
 ### BUGS
@@ -69,5 +67,5 @@ There is an error in the handling of the local position datarefs. An issue has b
 * [Script's Lua code](https://github.com/CaptainSpauldings/AMS/blob/main/scripts/SmartFlying.lua)
 * ['smartcopilot.cfg' for SmartFlying](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)
 * [SmartFlying Dataflow SVG file](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
-* ['SmartFlying Dataflow PDF file'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow.pdf)
+* [SmartFlying Dataflow PDF file](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow.pdf)
 * [SmartCopilot Home Page](https://sky4crew.com/smartcopilot/) (external link)
