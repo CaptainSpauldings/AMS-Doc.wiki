@@ -49,3 +49,6 @@ SmartFliing defines the following functions:
   * `smartfly.loop.idle()` - the idle loop, waiting for SmartCopilot to establish a connection.
   * `smartfly.loop.update_all()` - the active loop that syncronizes all the data, once SmartCopilot had established a valid connection.
 
+## DATAFLOW
+
+![SmartFlying Dataflow](https://github.com/CaptainSpauldings/AMS-Doc/blob/main/Scripts/SmartFlying/SmartFlying%20Dataflow.png)
