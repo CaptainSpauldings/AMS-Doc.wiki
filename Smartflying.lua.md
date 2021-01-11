@@ -8,6 +8,7 @@ SmartFlying is an hack to make possible formation flying using SmartCopilot. In 
 Install the script in FWL's Scripts folder and make sure to have AMS in your Modules directory.
 Smartflying has been tested with version 1.3 of AMS.
 
+SmartFlying need a configuration file ([smartcopilot.cfg](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)) that has to be installed in the aircraft's root directory.
 
 ## STRUCTURE ORGANIZATION
 
@@ -43,7 +44,7 @@ smartfly = {					-- **General variables**
 
 ### FUNCTIONS
 
-SmartFliing defines the following functions:
+SmartFlying defines the following functions:
   * `smartfly.init()` - to initialize all the data-structures; it's run automatically by `smartfly.loop.idle()`.
   * `smartfly.release_all()` - to release the controlled AI-Planes once the formation flying session is terminated.
   * `smartfly.loop.idle()` - the idle loop, waiting for SmartCopilot to establish a connection.
@@ -52,4 +53,12 @@ SmartFliing defines the following functions:
 ## DATAFLOW
 
 ![SmartFlying Dataflow](https://github.com/CaptainSpauldings/AMS-Doc/blob/main/Scripts/SmartFlying/SmartFlying%20Dataflow.png)
-(for larger image, right-click and open the above image in a new tab or download ['SmartFlying Dataflow.svg'](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg))
+(for larger image, right-click and open the above image in a new tab or download this version in SVG format ['SmartFlying Dataflow.svg'](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg))
+
+
+### LINKS
+
+* [AMS Scripts Repository](https://github.com/CaptainSpauldings/AMS/tree/main/scripts)
+* [Script Lua code](https://github.com/CaptainSpauldings/AMS/blob/main/scripts/SmartFlying.lua)
+* [smartcopilot.cfg for SmartFlying](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)
+* [SmartFlying Dataflow](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
