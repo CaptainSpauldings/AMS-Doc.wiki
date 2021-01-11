@@ -38,4 +38,4 @@
   * math
 
 # AMS Scripts
-### SmartFlying.lua
+### [SmartFlying.lua](https://github.com/CaptainSpauldings/AMS-Doc/wiki/Smartflying.lua)
