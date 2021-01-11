@@ -6,9 +6,9 @@ SmartFlying is an hack to make possible formation flying using SmartCopilot. In 
 ## USAGE
 
 Install the script in FWL's Scripts directory and make sure to have AMS in your Modules directory.
-Smartflying has been tested with version 1.3 of AMS.
+Smartflying has been tested with version 1.s of AMS.
 
-SmartFlying need a configuration file ([smartcopilot.cfg](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)) that has to be installed in the aircraft's root directory.
+SmartFlying needs a configuration file ([smartcopilot.cfg](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)) that has to be installed in the aircraft's root directory.
 
 ## STRUCTURE ORGANIZATION
 
