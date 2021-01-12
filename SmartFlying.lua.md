@@ -10,7 +10,7 @@ Smartflying has been tested with version 1.2 of AMS.
 
 SmartFlying needs a configuration file ([smartcopilot.cfg](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)) that has to be installed in the aircraft's root directory.
 
-## STRUCTURE ORGANIZATION
+## STRUCTURE
 
 The entire data structure that SmartFlying uses is collected in one single Lua table that contains also all the functions.
 
