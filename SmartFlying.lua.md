@@ -45,7 +45,7 @@ smartfly = {					-- **General variables**
 ### FUNCTIONS
 
 SmartFlying defines the following functions:
-  * `smartfly.init()` - to initialize all the data-structures; it's run automatically by `smartfly.loop.idle()`.
+  * `smartfly.init()` - to initialize all the data-structures; it's executed automatically by `smartfly.loop.idle()`.
   * `smartfly.release_all()` - to release the controlled AI-Planes once the formation flying session is terminated.
   * `smartfly.loop.idle()` - the idle loop, waiting for SmartCopilot to establish a connection.
   * `smartfly.loop.update_all()` - the active loop that syncronizes all the data, once SmartCopilot has established a valid connection.
