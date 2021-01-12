@@ -64,6 +64,7 @@ There is an error in the handling of the local position datarefs. An issue has b
 ### LINKS
 
 * [AMS Scripts Repository](https://github.com/CaptainSpauldings/AMS/tree/main/scripts)
+* [SmartFlying Discussion](https://github.com/orgs/CaptainSpauldings/teams/amsdevteam/discussions/2)
 * [SmartFlying Lua code](https://github.com/CaptainSpauldings/AMS/blob/main/scripts/SmartFlying.lua)
 * ['smartcopilot.cfg' for SmartFlying](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)
 * [SmartFlying Dataflow SVG file](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
