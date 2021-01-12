@@ -53,7 +53,7 @@ SmartFlying defines the following functions:
 ## DATAFLOW
 
 ![SmartFlying Dataflow](https://github.com/CaptainSpauldings/AMS-Doc/blob/main/Scripts/SmartFlying/SmartFlying%20Dataflow.png)
-To get a larger image, right-click and open the above image in a new tab. Alternatively you can download this chart in:
+To get a larger image, right-click and open the above image in a new tab. Alternatively download the above chart in:
 * SVG format - ['SmartFlying Dataflow.svg'](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
 * PDF format - ['SmartFlying Dataflow.pdf'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow.pdf)
 
