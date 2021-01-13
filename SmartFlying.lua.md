@@ -39,7 +39,7 @@ smartfly = {					-- **General variables**
 		ai_plane_local = {...},		-- contains the datarefs for the AI plane local position [issue #4]
 		ai_plane = {...}, 		-- contains all the dataref for the first AI plane
 		controls = {...}, 		-- contains the multiplayer control's dataref (`sim/multiplayer/controls/...`)
-		plane_data_size = {...}, 	-- contains the size of some datarefs array
+		plane_data_size = {...}, 	-- contains the size of some dataref arrays
 	},
 
 	C = {					-- **Constants (Lua doesn't have constants, so this is just a convention) **
