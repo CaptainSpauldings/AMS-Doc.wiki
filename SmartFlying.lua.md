@@ -62,14 +62,14 @@ To get a larger image, right-click and open the above image in a new tab. Altern
 * SVG format - ['SmartFlying Dataflow.svg'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow%20-%20Ver%200.5.svg)
 * PDF format - ['SmartFlying Dataflow.pdf'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow%20-%20Ver%200.5.pdf)
 
-### KNOWN ISSUES
+## KNOWN ISSUES
 
 * There is an error in the handling of the local position datarefs. An issue has been open for this [[issue #4](https://github.com/CaptainSpauldings/AMS/issues/4)].
 * In X-Plane the AI controlled aircraft looks sometimes quite jerky, especially if the two plans are going fast while flying close. This is an know issue and depends on X-Planes itself. Hopefully in a near future Laminar will fix it.
 * There is no datatef (known) to control the propeller of the AI aircraft, thus the remote plane will always look as it has the engine running, even if it's cold and dark.
 * Some plane uses custom datarefs or standard datarefs that are not present in the AI-plane set. If both the user and the remote plane uses the same aircraft model, it can happen that some parts of the AI-plane moves according to the user plane movements. This is the case, for instance, of the ailerons of the Yak-55. Either SmartFlying nor SmartCopilot can do anything to fix this problem.
 
-### LINKS
+## LINKS
 
 * [AMS Scripts Repository](https://github.com/CaptainSpauldings/AMS/tree/main/scripts)
 * [SmartFlying Discussion](https://github.com/orgs/CaptainSpauldings/teams/amsdevteam/discussions/2)
