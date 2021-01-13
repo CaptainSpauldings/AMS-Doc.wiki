@@ -1,3 +1,5 @@
+Current version 0.5
+
 ## DESCRIPTION
 
 SmartFlying is an hack to make possible formation flying using SmartCopilot. In order for it to works, **SmartCopilot** version **3.1.4-b1** is needed, because this version has been modified for this purpose.
@@ -22,7 +24,8 @@ smartfly = {					-- **General variables**
 	version,				-- current version of SmartFlying.lua
 	stage,					-- current development stage
 	_inited,				-- if the script, thus the data, have been initialized
-	is_master, 				-- if the user is the master (1) or the slave (0)
+	enabled,				-- is SmartCopilot enabled?
+	is_master, 				-- if the user is the master (1) or the slave (2)
 
 	CONF = {				-- **Configuration values**
 		SCP_MASTER,			-- SmartCopilot dataref for 'master' (generally `scp/api/ismaster`)
@@ -32,6 +35,7 @@ smartfly = {					-- **General variables**
 		master_data = {...},		-- contains all the custom dataref for the master plane
 		slave_data = {...}, 		-- contains all the custom dataref for the slave plane
 		user_plane = {...}, 		-- contains all the dataref for the user plane
+		ai_palne_local = {...},		-- contains the datarefs for the AI plane local position [issue #4]
 		ai_plane = {...}, 		-- contains all the dataref for the first AI plane
 		controls = {...}, 		-- contains the multiplayer control's dataref (`sim/multiplayer/controls/...`)
 		plane_data_size = {...}, 	-- contains the size of some datarefs array
@@ -52,10 +56,10 @@ SmartFlying defines the following functions:
 
 ## DATAFLOW
 
-![SmartFlying Dataflow](https://github.com/CaptainSpauldings/AMS-Doc/blob/main/Scripts/SmartFlying/SmartFlying%20Dataflow.png)
+![SmartFlying Dataflow](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow%20-%20Ver%200.5.png)
 To get a larger image, right-click and open the above image in a new tab. Alternatively download the above chart in:
-* SVG format - ['SmartFlying Dataflow.svg'](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/SmartFlying%20Dataflow.svg)
-* PDF format - ['SmartFlying Dataflow.pdf'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow.pdf)
+* SVG format - ['SmartFlying Dataflow.svg'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow%20-%20Ver%200.5.svg)
+* PDF format - ['SmartFlying Dataflow.pdf'](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Scripts/SmartFlying/SmartFlying%20Dataflow%20-%20Ver%200.5.pdf)
 
 ### KNOWN ISSUES
 
