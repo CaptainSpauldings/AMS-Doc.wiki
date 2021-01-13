@@ -1,3 +1,4 @@
+![SmartFlying](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Images/Formation-Flying.jpg)  
 Current version 0.5
 
 ## DESCRIPTION
