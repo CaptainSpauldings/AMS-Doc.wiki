@@ -3,7 +3,7 @@ Current version 0.7
 
 ## DESCRIPTION
 
-SmartFlying is an hack to make possible formation flying using SmartCopilot. In order for it to works, **SmartCopilot** version **3.1.4-b2** is needed, because this version has been modified for this purpose.
+SmartFlying is an hack to make possible formation flying using SmartCopilot. In order for it to works, the new version **3.1.4** of **SmartCopilot** is needed.
 
 
 ## USAGE
