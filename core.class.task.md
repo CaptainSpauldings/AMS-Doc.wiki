@@ -23,6 +23,9 @@ The _task class_ is used by the kernel scheduler to manage the background proces
 | `kill_flag` | _bool_ | Task set to be removed |
 | `sleeping_flag` | _bool_ | Task set to be sleeping |
 | `priority_flag` | _bool_ | Task set to hi priority |
+| `error_flag` | _bool_ | Last execution encountered an error |
+| `error_cnt` | _number_ | Total number of consecutive execution's errors |
+| `error_limit` | _number_ | Maximum number errors before process is killed |
 | `calls` | _number_ | Number of times this task has been called |
 | `cpu_time` | _number_ | The CPU time of last execution |
 | `max_cpu_time` | _number_ | The maximum time spent for an execution |
