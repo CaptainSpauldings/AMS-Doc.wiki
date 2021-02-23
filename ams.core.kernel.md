@@ -12,10 +12,10 @@ It returns a pointer to the internal data structure, `<core>`, used to expands t
 ### PROVIDES
 
 Provides the following public methods:
-* [ams:exec()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec()) - creates a task object to execute a function in background.
-* [ams:kill()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:kill()) - kills an existing task.
-* [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause()) - pauses a running task, putting it in 'sleep' status.
-* [ams:resume()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:resume()) - resumes sleeping task.
+* [`ams:exec()`](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:exec()) - creates a task object to execute a function in background.
+* [`ams:kill()`](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:kill()) - kills an existing task.
+* [`ams:pause()`](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause()) - pauses a running task, putting it in 'sleep' status.
+* [`ams:resume()`](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:resume()) - resumes sleeping task.
 
 Provides the following constants:
 * `ams.C.FRAME_LOOP`
