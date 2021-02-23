@@ -10,7 +10,6 @@
     * ams:create_dref()
     * ams:create_command()
     * ams:map_dref()
-    * ams:encapsulate()
   * ams.core.wm
     * ams:register_window()
   * ams.core.for_loop
