@@ -6,7 +6,7 @@ This core module contains the methods and functions needed to handle _dataref_ a
 
 `require('ams.core.dre_mgr')`
 
-Adds the methods for handling _dataref_ and _commandref_ to the class '`ams`'.
+Adds the methods for handling _dataref_ and _commandref_ to the package '`ams`'.
 
 ### PROVIDES
 
