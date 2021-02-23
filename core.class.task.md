@@ -3,28 +3,28 @@
 The _task class_ is used by the kernel scheduler to manage the background processes handled.
 
 ## STRUCTURE
-| core.class.task. | | |
+| `core.class.task.` | type | description |
 |-:|:-:|:-|
-| exec | _method_ | public |
-| kill | _method_ | public |
-| pause | _method_ | public |
-| resume | _method_ | public |
-| hi_priority | _method_ | public |
-| low_priority | _method_ | public |
-| set_queue | _method_ | public |
-| set_parm | _method_ | public |
-| parm | _variable_ | public |
-| | | |
-| funct | _function_ptr_ | private |
-| terminate | _function_ptr_ | private |
-| queue | _number_ | private |
-| queue_order | _number_ | private |
-| queue_stats | _array_ptr_ | private |
-| kill_flag | _bool_ | private |
-| sleeping_flag | _bool_ | private |
-| priority_flag | _bool_ | private |
-| calls | _number_ | private |
-| cpu_time | _number_ | private |
-| max_cpu_time | _number_ | private |
-| total_cpu_time | _number_ | private |
-| _super_max_cpu_time | _number_ | private |
+| **PUBLIC** | | |
+| `exec()` | _method_ | Executes the task's function |
+| `kill()` | _method_ | Kills itself |
+| `pause()` | _method_ | Pauses itself until resumed or killed |
+| `resume()` | _method_ | Resumes after pause |
+| `hi_priority()` | _method_ | Set as hi-priority tasks |
+| `low_priority()` | _method_ | Set as low-priority task |
+| `set_queue(...)` | _method_ | Move itself to another queue |
+| `set_parm(...)` | _method_ | Changes user parameter |
+| `parm` | _variable_ | Parameter allocated for user's purpose |
+| **PRIVATE** | | |
+| `funct(self)` | _function_ptr_ | The function tha this task calls |
+| `queue` | _number_ | The current queue for this task |
+| `queue_order` | _number_ | Position in queue during last execution |
+| `queue_stats` | _array_ptr_ | |
+| `kill_flag` | _bool_ | Task set to be removed |
+| `sleeping_flag` | _bool_ | Task set to be sleeping |
+| `priority_flag` | _bool_ | Task set to hi priority |
+| `calls` | _number_ | Number of times this task has been called |
+| `cpu_time` | _number_ | The CPU time of last execution |
+| `max_cpu_time` | _number_ | The maximum time spent for an execution |
+| `total_cpu_time` | _number_ | Sum of total CPU time spent |
+| `_super_max_cpu_time` | _number_ | |
