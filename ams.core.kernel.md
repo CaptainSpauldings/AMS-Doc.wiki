@@ -25,7 +25,7 @@ Provides the following constants:
 * `ams.C.GUI_LOOP`
 * `ams.C.EXIT_LOOP`
 
-It also provides variable with general informations about the package:
+It also provides variables with general informations about the package:
 * `ams.version` - contains the actual version of AMS
 * `ams.stage` - a string that indicates the current development stage
 
