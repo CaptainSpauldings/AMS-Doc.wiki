@@ -17,7 +17,7 @@ Provides the following public methods:
 * [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause()) - pauses a running task, putting it in 'sleep' status.
 * [ams:resume()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:resume()) - resumes sleeping task.
 
-Provides the following variables which are intended as constants:
+Provides the following constants:
 * `ams.C.FRAME_LOOP`
 * `ams.C.DRAW_LOOP`
 * `ams.C.OFTEN_LOOP`
