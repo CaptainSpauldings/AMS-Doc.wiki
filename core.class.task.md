@@ -12,7 +12,7 @@ The _task class_ is used by the kernel scheduler to manage the background proces
 | `resume()` | _method_ | Resumes after pause |
 | `hi_priority()` | _method_ | Set as hi-priority tasks |
 | `low_priority()` | _method_ | Set as low-priority task |
-| `set_queue(<queue>)` | _method_ | Move itself to another queue |
+| `set_queue(queue)` | _method_ | Move itself to another queue |
 | `set_parm(...)` | _method_ | Changes user parameter |
 | `parm` | _variable_ | Parameter allocated for user's purpose |
 | **PRIVATE** | | |
