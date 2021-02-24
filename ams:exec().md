@@ -24,17 +24,17 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 
 ## TASK OBJECT METHODS
 
-| <task_object> | | |
+| `<task_object>` | | |
 |-:|:-:|:-|
-| exec() | _method_ | executes the function (typically used by the kernel scheduler) |
-| kill() | _method_ | kill it self |
-| pause() | _method_ | pauses the task indefinitively |
-| resume() | _method_ | resumes the execution once paused |
-| hi_priority() | _method_ | sets the process as 'hi-priority' |
-| low_priority() | _method_ | sets the process as 'low-priority' |
-| set_queue(<queue>) | _method_ | move the process to the give <queue> (see [kernel constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides)) |
-| set_parms(<value>) | _method_ | sets the `parm` variable to <value>. |
-| parm | _variable_ | can hold any kind of user value or array |
+| `exec()` | _method_ | executes the function (typically used by the kernel scheduler) |
+| `kill()` | _method_ | kill it self |
+| `pause()` | _method_ | pauses the task indefinitively |
+| `resume()` | _method_ | resumes the execution once paused |
+| `hi_priority()` | _method_ | sets the process as 'hi-priority' |
+| `low_priority()` | _method_ | sets the process as 'low-priority' |
+| `set_queue(<queue>)` | _method_ | move the process to the give <queue> (see [kernel constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides)) |
+| `set_parms(<value>)` | _method_ | sets the `parm` variable to <value>. |
+| `parm` | _variable_ | can hold any kind of user value or array |
 
 
 ## EXAMPLES
