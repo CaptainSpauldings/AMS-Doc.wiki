@@ -44,7 +44,7 @@ This is useful to monitor the performance of the running processes and make a be
 &nbsp;  
 ### • DATAREF MANAGER
 
-AMS implement a system to take tracks of the datarefs' access requested by the scripts, to avoid duplicate access for the ones used by multiple scritps. It also takes care of making the custom defined datarefs visible to DatarefTool.
+AMS implement a system to take tracks of the datarefs' access requested by the scripts, to avoid duplicate access for the ones used by multiple scritps. It also takes care of making the custom defined datarefs and commandrefs visible to DatarefTool.
 &nbsp;  
 &nbsp;  
 ### • QUARANTINE-FREE LOADER
