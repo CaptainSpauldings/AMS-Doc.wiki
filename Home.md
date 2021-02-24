@@ -1,4 +1,4 @@
-# Adavanced Management System Wiki
+# Advanced Management System Wiki
 
 ![Read the Doc!](https://github.com/CaptainSpauldings/AMS-Doc/blob/main/Images/Belushi/Read_the_doc.jpg)
 
