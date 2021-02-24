@@ -1,7 +1,7 @@
 ## DESCRIPTION
 
-This method creates a task which will run a given _function_ and inserts it in the kernel scheduler, handled by the kernel main process.
-It returns the pointer to the _task object_ created and the task's ID number in the scheduler.
+This method creates a task, which will run a given _function_, and inserts it in the kernel queue, handled by the kernel main process.
+It returns the pointer to the _task object_ created and the task's ID number in the queue.
 
 
 ## SYNTAX
