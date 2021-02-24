@@ -11,7 +11,7 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 ### PARAMETERS
 * `<funtion_to_call>` - the pointer to the _function_ that will be called at each iteration;
 * `<task_description>` - a string containing the name that will appear in the status informations;
-* `[<loop_queue>]` - optional, the background loop where the task should be inserted, it defaults to `ams.C.FRAME_LOOP`; (see [ams.core.kernel](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides))
+* `[<loop_queue>]` - optional, the background loop where the task should be inserted, it defaults to `ams.C.FRAME_LOOP`; (see [ams.C](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.C))
 * `[<opt_param>]` - optional, custom data to be used in the _function_'s body.
 
 ### RETURNS
