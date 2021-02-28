@@ -58,6 +58,12 @@ All the scripts are loaded in protected mode, so the eventual errors on the scri
 
 AMS can install it's **_Kickstarter_** to get automatically loaded upon FlyWithLua startup.  
 This allows AMS to take control on all the scripts available, not only the ones that explicitly requires it, tracking their performarce and dataref usages.
+&nbsp;  
+&nbsp;  
+### • DEDICATED LOG FILE
+
+AMS can divert all the output messages to a dedicated log file called `AMS_debug.log` that can be found in X-Plane's main dir. This make easier to browse the log and check for error messages.  
+AMS's logger will take care of automatically insert the timestamp and the name of the script at the beginning of each entry in the file.
 
 &nbsp;  
 &nbsp;  
