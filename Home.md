@@ -11,7 +11,7 @@
 ## DESCRIPTION
 
 AMS is a Lua library package for FlyWithLua.  
-It allows a precise control on the tasks called at each loop and provides additional integration with X-Plane's SDK.
+It allows a precise control over the tasks called at each loop and provides additional integration with X-Plane's SDK.
 
 &nbsp;  
 &nbsp;  
