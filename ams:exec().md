@@ -64,7 +64,7 @@ end
 
 ams:exec(repetitive_task, "My Neverending Loop", ams.C.SOMETIMES_LOOP)	--> every 10 second
 ```
-
+  
 ```lua
 require('ams')
 
@@ -83,7 +83,7 @@ end
 
 ams:exec(my_counter, "My Counter is counting...", ams.C.OFTEN_LOOP, 0)
 ```
-
+  
 ```lua
 require('ams')
 
