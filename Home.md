@@ -11,7 +11,7 @@
 ## DESCRIPTION
 
 AMS is a Lua library package for FlyWithLua.  
-It allows a precise control over the tasks called at each loop and provides additional integration with X-Plane's SDK.
+It allows a precise control over the tasks called at each loop and provides additional integration with X-Plane SDK.
 
 &nbsp;  
 &nbsp;  
@@ -70,9 +70,10 @@ AMS's logger will take care of automatically inserting the timestamp and the nam
 
 ## BLOCK DIAGRAM
 
-AMS lays on top of FlyWithLua to get access to X-Plane's SDK; it also implements it's own SDK wrapper to add functions missing in FlyWithLua.
+AMS lays on top of FlyWithLua to get access to X-Plane SDK; it also implements it's own SDK wrapper to add functions missing in FlyWithLua.
 
-The following is the blockdiagram of AMS used just as packages, called by the scripts that need it, and used with **_Kickstarter_**, where AMS takes control of all the installed scripts.
+The following is the block diagram of AMS used just as packages, called by the scripts that need it, and used with **_Kickstarter_**, where AMS takes control of all the installed scripts.
 
 ![AMS blockdiagram](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Images/ams.core.kernel/ams%20blockchart.png)
+
 
