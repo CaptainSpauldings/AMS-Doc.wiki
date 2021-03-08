@@ -56,7 +56,7 @@ All the scripts are loaded in protected mode, so the eventual errors on the scri
 &nbsp;  
 ### • KICKSTARTER
 
-AMS can install it's **_Kickstarter_** to get automatically loaded upon FlyWithLua startup.  
+AMS can install its **_Kickstarter_** to get automatically loaded upon FlyWithLua startup.  
 This allows AMS to take control of all the scripts available, not only the ones that explicitly require it, tracking their performance and dataref usage.
 &nbsp;  
 &nbsp;  
