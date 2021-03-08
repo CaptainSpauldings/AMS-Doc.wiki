@@ -74,6 +74,6 @@ AMS lays on top of FlyWithLua to get access to X-Plane SDK; it also implements i
 
 The following is the block diagram of AMS used just as packages, called by the scripts that need it, and used with **_Kickstarter_**, where AMS takes control of all the installed scripts.
 
-![AMS blockdiagram](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Images/ams.core.kernel/ams%20blockchart.png)
+![AMS block diagram](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Images/ams.core.kernel/ams%20blockchart.png)
 
 
