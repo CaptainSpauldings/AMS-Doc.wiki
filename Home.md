@@ -1,6 +1,6 @@
 # Advanced Management System Wiki
 
-![Read the Doc!](https://github.com/CaptainSpauldings/AMS-Doc/blob/main/Images/Belushi/Read_the_doc.jpg)
+![Read the Doc!](https://github.com/CaptainSpauldings/AMS-Doc/raw/main/Images/Belushi/Read_the_doc.jpg)
 
 [AMS Wiki](https://github.com/CaptainSpauldings/AMS-Doc/wiki)  
 [AMS Source code](https://github.com/CaptainSpauldings/AMS)  
