@@ -49,7 +49,7 @@ end
 
 local my_task = ams:exec(my_funct, "My Test Function")
 ```
-
+  
 ```lua
 require('ams')
 
