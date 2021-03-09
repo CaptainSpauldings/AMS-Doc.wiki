@@ -13,8 +13,8 @@ The _task class_ is used by the kernel scheduler to manage the background proces
 | `hi_priority()` | _method_ | Set as hi-priority tasks |
 | `low_priority()` | _method_ | Set as low-priority task |
 | `set_queue(queue)` | _method_ | Move itself to another queue |
-| `set_arg(...)` | _method_ | Changes user argument |
-| `arg` | _variable_ | User argument |
+| `set_arg(<el>)` | _method_ | Sets the `arg` variable to <el> |
+| `arg` | _variable_ | Holds any kind of user value or array |
 | **PRIVATE** | | |
 | `funct(self)` | _function_ptr_ | The function that this task calls |
 | `queue` | _number_ | The current queue for this task |
