@@ -26,11 +26,11 @@ Defines a global `vec2` constructor.
 | `<v1> % <v2>` | _operand_ | Modulo of vector division |
 | `<v1> ^ <v2>` | _operand_ | Elevation to power |
 | | | |
-| `<v1> < <v2>` | _test_ | Test if one vector is less than the other |
-| `<v1> <= <v2>` | _test_ | Test if one vector is less or equal than the other |
-| `<v1> == <v2>` | _test_ | Test if vectors are equals |
-| `<v1> >= <v2>` | _test_ | Test if one vector is greather or equal than the other |
-| `<v1> > <v2>` | _test_ | Test if one vector is greather than the other |
+| `<v1> < <v2>` | _test_ | Returns true if one vector is less than the other |
+| `<v1> <= <v2>` | _test_ | Returns true if one vector is less or equal than the other |
+| `<v1> == <v2>` | _test_ | Returns true if both vectors are equals |
+| `<v1> >= <v2>` | _test_ | Returns true if one vector is greather or equal than the other |
+| `<v1> > <v2>` | _test_ | Returns true if one vector is greather than the other |
 | | | |
 | `<v1>:sq_len()` | _method_ | Returns the squared length (magnitude) of the vector |
 | `<v1>:len()` | _method_ | Returns the length (magnitude) of the vector |
