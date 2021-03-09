@@ -19,6 +19,6 @@ Provides the following public methods:
 
 Nothing.
 
-### REQUIRES
+### DEPENDANCIES
 
 * [ams.core.kernel](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel)
