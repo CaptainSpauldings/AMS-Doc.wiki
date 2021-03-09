@@ -33,7 +33,7 @@ It also provides variables with general informations about the package:
 
 * `<core>` - array pointer to the internal data structure
 
-### REQUIRES
+### DEPENDANCIES
 
-Nothing.
+None.
 
