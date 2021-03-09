@@ -6,17 +6,17 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 
 ## SYNTAX
 
-`<task_object>, <task_number> = ams:exec(<function_to_call>, <task_description>, [<loop_queue>], [<opt_param>])`
+`<task>, <ID> = ams:exec(<function_to_call>, <description>, [<loop_queue>], [<opt_param>])`
 
 ### PARAMETERS
 * `<funtion_to_call>` - the pointer to the _function_ that will be called at each iteration;
-* `<task_description>` - a string containing the name that will appear in the status informations;
+* `<description>` - a string containing the name that will appear in the status informations;
 * `[<loop_queue>]` - optional, the background loop where the task should be inserted, it defaults to `ams.C.FRAME_LOOP`; (see [ams.C](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.C))
 * `[<opt_param>]` - optional, custom data to be used in the _function_'s body.
 
 ### RETURNS
-* `<task_object>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
-* `<task_number>` - the task's unique identification number.
+* `<task>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
+* `<ID>` - the task's unique identification number.
 
 ### REQUIRES
 
@@ -24,17 +24,17 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 
 ## TASK OBJECT METHODS
 
-| `<task_object>` | | |
+| | type | description |
 |-:|:-:|:-|
-| `exec()` | _method_ | executes the function (typically used by the kernel scheduler) |
-| `kill()` | _method_ | kill it self |
-| `pause()` | _method_ | pauses the task indefinitively |
-| `resume()` | _method_ | resumes the execution once paused |
-| `hi_priority()` | _method_ | sets the process as 'hi-priority' |
-| `low_priority()` | _method_ | sets the process as 'low-priority' |
-| `set_queue(<queue>)` | _method_ | move the process to the give <queue> (see [kernel constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides)) |
-| `set_parms(<value>)` | _method_ | sets the `parm` variable to <value>. |
-| `parm` | _variable_ | can hold any kind of user value or array |
+| `<task>:exec()` | _method_ | Executes the function (typically used by the kernel scheduler) |
+| `<task>:kill()` | _method_ | Kill it self |
+| `<task>:pause()` | _method_ | Pauses the task indefinitively |
+| `<task>:resume()` | _method_ | Resumes the execution once paused |
+| `<task>:hi_priority()` | _method_ | Sets the process as 'hi-priority' |
+| `<task>:low_priority()` | _method_ | Sets the process as 'low-priority' |
+| `<task>:set_queue(queue)` | _method_ | Move the process to the give <queue> (see [kernel constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides)) |
+| `<task>:set_parms(value)` | _method_ | Sets the `parm` variable to <value>. |
+| `<task>.parm` | _variable_ | Holds any kind of user value or array |
 
 
 ## EXAMPLES
