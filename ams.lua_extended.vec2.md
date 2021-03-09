@@ -12,7 +12,7 @@ Defines a global `vec2` constructor.
 
 * `vec2(x, y)` - Creates a new `vec2` object and returns it;
 * `vec2.from_angle(ang)` - Creates a new `vec2` object based on the given angle in radians, and returns it.
-* `vec2.copy(<v>)` - Makes a copy of the given vector, and returns it.
+* `vec2.copy(vec)` - Makes a copy of the given vector, and returns it.
 
 ### VEC2 CLASS
 
