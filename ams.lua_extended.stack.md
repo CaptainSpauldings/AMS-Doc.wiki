@@ -10,7 +10,7 @@ Defines a global `stack` constructor.
 
 ### PROVIDES
 
-* `stack(array, size)` - Creates a new `stack` object and returns it;
+* `stack(size)` - Creates a new `stack` object of given size and returns it
 
 ### STACK CLASS
 
