@@ -33,6 +33,8 @@ Defines a global `vec2` constructor.
 | `<v1> >= <v2>` | _test_ | Returns true if one vector is greather or equal than the other |
 | `<v1> > <v2>` | _test_ | Returns true if one vector is greather than the other |
 | | | |
+| `<v1>()` | _method_ | Returns the two components of the vector |
+| `<v1>(<x>, <y>)` | _method_ | Sets the two components of the vector and returns them |
 | `<v1>:sq_len()` | _method_ | Returns the squared length (magnitude) of the vector |
 | `<v1>:len()` | _method_ | Returns the length (magnitude) of the vector |
 | `<v1>:toangle()` | _method_ | Returns the vector in angle radiants |
