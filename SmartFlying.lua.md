@@ -71,7 +71,7 @@ To get a larger image, right-click and open the above image in a new tab. Altern
 
 ## LINKS
 
-* [AMS Scripts Repository](https://github.com/CaptainSpauldings/AMS/tree/main/scripts)
+* [AMS Scripts Repository](https://github.com/CaptainSpauldings/AMS/tree/main/scripts) (private)
 * [SmartFlying Discussion](https://github.com/orgs/CaptainSpauldings/teams/amsdevteam/discussions/2) (private)
 * [SmartFlying Lua code](https://github.com/CaptainSpauldings/AMS/blob/main/scripts/SmartFlying.lua) (private)
 * ['smartcopilot.cfg' for SmartFlying](https://raw.githubusercontent.com/CaptainSpauldings/AMS-Doc/main/Scripts/SmartFlying/smartcopilot.cfg)
