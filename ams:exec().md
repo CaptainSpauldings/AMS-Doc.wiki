@@ -6,13 +6,13 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 
 ## SYNTAX
 
-`<task>, <taks_ID> = ams:exec(<function_to_call>, <description>, [<loop_queue>], [<opt_param>])`
+`<task>, <taks_ID> = ams:exec(<function_to_call>, <description>, [<loop_queue>], [<opt_arg>])`
 
 ### PARAMETERS
 * `<funtion_to_call>` - the pointer to the _function_ that will be called at each iteration;
 * `<description>` - a string containing the name that will appear in the status informations;
 * `[<loop_queue>]` - optional, the background loop where the task should be inserted, it defaults to `ams.C.FRAME_LOOP`; (see [ams.C](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.C))
-* `[<opt_param>]` - optional, custom data to be used in the _function_'s body.
+* `[<opt_arg>]` - optional, custom arguments to be used in the _function_'s body.
 
 ### RETURNS
 * `<task>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
@@ -33,8 +33,8 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 | `<task>:hi_priority()` | _method_ | Sets the process as 'hi-priority' |
 | `<task>:low_priority()` | _method_ | Sets the process as 'low-priority' |
 | `<task>:set_queue(queue)` | _method_ | Move the process to the give <queue> (see [kernel constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides)) |
-| `<task>:set_parm(el)` | _method_ | Sets the `parm` variable to <el> |
-| `<task>.parm` | _variable_ | Holds any kind of user value or array |
+| `<task>:set_arg(el)` | _method_ | Sets the `parm` variable to <el> |
+| `<task>.arg` | _variable_ | Holds any kind of user value or array |
 
 
 ## EXAMPLES
