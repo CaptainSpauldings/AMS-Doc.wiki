@@ -52,7 +52,7 @@
 ### **ams.install**
   * ams.install.loader
 ### **ams.ext**
-### Kickstarter
+### kickstarter
 
 # AMS Scripts
 ### [SmartFlying.lua](https://github.com/CaptainSpauldings/AMS-Doc/wiki/SmartFlying.lua)
