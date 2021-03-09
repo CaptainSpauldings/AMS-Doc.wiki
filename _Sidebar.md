@@ -25,6 +25,10 @@
     * ams:procs_mon()
   * ams.core.debug
   * ams.core.config
+### **ams.sys**
+  * ams.sys.info
+  * ams.sys.timer
+  * ams.sys.win.timer
 ### **ams.SDK**
   * ams.SDK.XPML
   * ams.SDK.scenery
@@ -45,7 +49,10 @@
   * ams.carillon.carillon
 ### **ams.utils**
   * ams.utils.tts
+### **ams.install**
+  * ams.install.loader
 ### **ams.ext**
+### Kickstarter
 
 # AMS Scripts
 ### [SmartFlying.lua](https://github.com/CaptainSpauldings/AMS-Doc/wiki/SmartFlying.lua)
