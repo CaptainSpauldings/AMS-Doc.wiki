@@ -10,7 +10,7 @@ Defines a global `constats` constructor.
 
 ### PROVIDES
 
-* `constants(array)` - Creates a new `constants` object and returns it;
+* `constants(array)` - Creates a new constants object and returns it;
 
 ### CONSTANTS CLASS
 
