@@ -19,7 +19,7 @@ Defines a global `constats` constructor.
 | | | |
 | `<constants>:pairs()` | _iterator_ | Returns a key-value pair at each iteration |
 | | | |
-| `<constants>.<key> | _write_once_ | The constant variable |
+| `<constants>.<key>` | _write_once_ | The constant variable |
 
 
 ### RETURNS
