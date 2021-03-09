@@ -59,6 +59,6 @@ Defines a global `vec2` constructor.
 
 Nothing.
 
-### REQUIRES
+### DEPENDANCIES
 
-Nothing.
+None.
