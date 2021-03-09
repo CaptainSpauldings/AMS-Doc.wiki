@@ -35,5 +35,9 @@ It also provides variables with general informations about the package:
 
 ### DEPENDANCIES
 
-None.
-
+* socket
+* ams.core.config
+* ams.core.debug
+* ams.lua_extended.constants
+* ams.sys
+* ams.SDK.processing
