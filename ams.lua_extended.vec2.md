@@ -10,14 +10,14 @@ Defines a global `vec2` constructor.
 
 ### PROVIDES
 
-* `vec2(x, y)` - Creates a new vector object and returns it;
-* `vec2.from_angle(ang)` - Creates a new vector object based on the given angle in radians, and returns it.
+* `vec2(x, y)` - Creates a new `vec2` object and returns it;
+* `vec2.from_angle(ang)` - Creates a new `vec2` object based on the given angle in radians, and returns it.
 
-### METHODS
+### VEC2 CLASS
 
-| `vec2` | type | description |
+| | type | description |
 |-:|:-:|:-|
-| **PUBLIC** | | |
+| | | |
 | `<v1> + <v2>` | _operand_ | Sum of two vectors |
 | `<v2> - <v2>` | _operand_ | Subtraction of two vectors |
 | `<v1> * <v2>` | _operand_ | Multiplication of two vectors |
@@ -25,11 +25,13 @@ Defines a global `vec2` constructor.
 | `-<v1>` | _operand_ | Negation of a vector |
 | `<v1> % <v2>` | _operand_ | Modulo of vector division |
 | `<v1> ^ <v2>` | _operand_ | Elevation to power |
+| | | |
 | `<v1> < <v2>` | _test_ | Test if one vector is less than the other |
 | `<v1> <= <v2>` | _test_ | Test if one vector is less or equal than the other |
 | `<v1> == <v2>` | _test_ | Test if vectors are equals |
 | `<v1> >= <v2>` | _test_ | Test if one vector is greather or equal than the other |
 | `<v1> > <v2>` | _test_ | Test if one vector is greather than the other |
+| | | |
 | `<v1>:sq_len()` | _method_ | Returns the squared length (magnitude) of the vector |
 | `<v1>:len()` | _method_ | Returns the length (magnitude) of the vector |
 | `<v1>:toangle()` | _method_ | Returns the vector in angle radiants |
