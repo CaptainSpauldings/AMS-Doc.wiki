@@ -30,6 +30,8 @@
   * ams.SDK.datarefs
   * ams.SDK.AIplanes
   * ams.SDK.menus
+  * ams.SDK.processing
+  * ams.SDK.graphics
 ### [**ams.lua_extended**](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended)
   * ams.lua_extended.math
   * ams.lua_extended.strings
