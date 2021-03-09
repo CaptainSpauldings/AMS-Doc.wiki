@@ -21,4 +21,4 @@ None.
 
 ## EXAMPLES
 
-(see [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause()#examples))
+see [ams:pause()](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams:pause()#examples)
