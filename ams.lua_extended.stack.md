@@ -29,6 +29,9 @@ Defines a global `stack` constructor.
 | `<stack>:min([num])` | _method_ | Returns the smallest value in the stack or in the first `num` elements |
 | `<stack>:sum([num])` | _method_ | Returns the sum of all the values in the stack or of the first `num` elements |
 | `<stack>:average([num])` | _method_ | Returns the average of all the values in the stack or of the first `num` elements |
+| | | |
+| `<stack>.last` | _read-only_ | Index of the last element of the stack |
+| `<stack>.size` | _variable_ | Dimension of the stack |
 
 ### RETURNS
 
