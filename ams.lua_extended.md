@@ -1,6 +1,6 @@
 ## DESCRIPTION
 
-A collection of packages, unrelated to XPlane and FlyWithLua, to increase the basic Lua funtionalities.
+A collection of packages, unrelated to XPlane and FlyWithLua, to increase the basic Lua functionalities.
 
 ## USAGE
 
