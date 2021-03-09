@@ -33,7 +33,7 @@
 ### **ams.lua_extended**
   * ams.lua_extended.math
   * ams.lua_extended.strings
-  * ams.lua_extended.vec2
+  * [ams.lua_extended.vec2](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.vec2)
   * ams.lua_extended.constats
   * ams.lua_extended.stack
 ### **ams.carillon**
