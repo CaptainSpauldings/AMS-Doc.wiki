@@ -6,7 +6,7 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 
 ## SYNTAX
 
-`<task>, <ID> = ams:exec(<function_to_call>, <description>, [<loop_queue>], [<opt_param>])`
+`<task>, <taks_ID> = ams:exec(<function_to_call>, <description>, [<loop_queue>], [<opt_param>])`
 
 ### PARAMETERS
 * `<funtion_to_call>` - the pointer to the _function_ that will be called at each iteration;
@@ -16,7 +16,7 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 
 ### RETURNS
 * `<task>` - a pointer to the _task object_; (see [core.class.task](https://github.com/CaptainSpauldings/AMS-Doc/wiki/core.class.task))
-* `<ID>` - the task's unique identification number.
+* `<task_ID>` - the task unique identification number.
 
 ### REQUIRES
 
