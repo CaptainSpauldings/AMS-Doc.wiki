@@ -40,6 +40,8 @@ Defines a global `vec2` constructor.
 | `<v1>:distance(<v2>)` | _method_ | Returns the distance between the coordinates of two vectors |
 | `<v1>:dot(<v2>)` | _method_ | Returns the dot product of two vectors |
 | `<v1>:cross(<v2>)` | _method_ | Returns the cross product of two vectors |
+| | | |
+| `<v1>:dup()` | _method_ | Returns a copy of itself |
 | `<v1>:negate()` | _method_ | Negates the vector and returns itself |
 | `<v1>:add(<v2>)` | _method_ | Sum with another vector and returns itself |
 | `<v1>:sub(<v2>)` | _method_ | Subtracts with another vector and returns itself |
