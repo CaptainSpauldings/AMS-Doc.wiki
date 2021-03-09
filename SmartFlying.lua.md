@@ -41,7 +41,6 @@ smartfly = {					-- **General variables**
 		controls = {...}, 		-- contains the multiplayer control's dataref (`sim/multiplayer/controls/...`)
 		plane_data_size = {...}, 	-- contains the size of some dataref arrays
 	},
-
 }
 ```
 
