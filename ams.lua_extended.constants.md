@@ -1,6 +1,6 @@
 ## DESCRIPTION
 
-Implements constants variables. Each key of the constants' table can be written only once during the initialization and can not be modified any more.
+Implements constants variables. Each key of the constants object can be written only once during the initialization and can not be modified any more.
 
 ## USAGE
 
@@ -17,7 +17,7 @@ Defines a global `constats` constructor.
 | | type | description |
 |-:|:-:|:-|
 | | | |
-| `<constants>:pairs()` | _iterator_ | Returns an element at each iteration |
+| `<constants>:pairs()` | _iterator_ | Returns a key-value pair at each iteration |
 
 
 ### RETURNS
