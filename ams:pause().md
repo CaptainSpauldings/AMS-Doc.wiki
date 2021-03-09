@@ -9,7 +9,7 @@ This method pauses the task referenced by the given _<task_ID>_ idefinitively. I
 
 ### PARAMETERS
 
-* `<task_ID>` - the scheduler's ID of the task.
+* `<task_ID>` - the ID of the task.
 
 ### RETURNS
 
