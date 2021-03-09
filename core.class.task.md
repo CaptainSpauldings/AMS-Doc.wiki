@@ -16,7 +16,7 @@ The _task class_ is used by the kernel scheduler to manage the background proces
 | `set_parm(...)` | _method_ | Changes user parameter |
 | `parm` | _variable_ | Parameter allocated for user's purpose |
 | **PRIVATE** | | |
-| `funct(self)` | _function_ptr_ | The function tha this task calls |
+| `funct(self)` | _function_ptr_ | The function that this task calls |
 | `queue` | _number_ | The current queue for this task |
 | `queue_order` | _number_ | Position in queue during last execution |
 | `queue_stats` | _array_ptr_ | |
