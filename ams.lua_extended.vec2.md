@@ -37,7 +37,7 @@ Defines a global `vec2` constructor.
 | `<v1>(<x>, <y>)` | _method_ | Sets the two components of the vector and returns them |
 | `<v1>:sq_len()` | _method_ | Returns the squared length (magnitude) of the vector |
 | `<v1>:len()` | _method_ | Returns the length (magnitude) of the vector |
-| `<v1>:toangle()` | _method_ | Returns the vector in angle radiants |
+| `<v1>:toangle()` | _method_ | Returns the vector in angle radians |
 | `<v1>:angle(<v2>)` | _method_ | Returns the angle between two vectors |
 | `<v1>:distance(<v2>)` | _method_ | Returns the distance between the coordinates of two vectors |
 | `<v1>:dot(<v2>)` | _method_ | Returns the dot product of two vectors |
@@ -53,7 +53,7 @@ Defines a global `vec2` constructor.
 | `<v1>:pow(<v2>)` | _method_ | Elevate to the power of another vector and returns itself | 
 | `<v1>:norm()` | _method_ | Normalize and returns itself |
 | `<v1>:normal()` | _method_ | Rotates to perpendicular and returns itself |
-| `<v1>:rotate(ang, [<v2>])` | _method_ | Rotates by `ang` radiants around the optional center `<v2>` and returns itself |
+| `<v1>:rotate(ang, [<v2>])` | _method_ | Rotates by `ang` radians around the optional center `<v2>` and returns itself |
 
 ### RETURNS
 
