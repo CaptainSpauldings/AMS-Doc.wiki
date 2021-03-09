@@ -54,6 +54,9 @@ Defines a global `vec2` constructor.
 | `<v1>:norm()` | _method_ | Normalize and returns itself |
 | `<v1>:normal()` | _method_ | Rotates to perpendicular and returns itself |
 | `<v1>:rotate(ang, [<v2>])` | _method_ | Rotates by `ang` radians around the optional center `<v2>` and returns itself |
+| | | |
+| `<v1>.x` | _variable_ | The X coordinate of the vector |
+| `<v1>.y` | _variable_ | The Y coordinate of the vector |
 
 ### RETURNS
 
