@@ -23,6 +23,8 @@
     * ams:spc()
   * [ams.core.procs_mon](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.procs_mon)
     * ams:procs_mon()
+  * ams.core.debug
+  * ams.core.config
 ### **ams.SDK**
   * ams.SDK.XPML
   * ams.SDK.scenery
