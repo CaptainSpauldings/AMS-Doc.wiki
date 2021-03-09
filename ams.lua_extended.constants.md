@@ -6,7 +6,7 @@ Implements constants variables. Each key of the constants object can be written 
 
 `require('ams.lua_extended.constants')`
 
-Defines a global `constats` constructor.
+Defines a global `constants` constructor.
 
 ### PROVIDES
 
