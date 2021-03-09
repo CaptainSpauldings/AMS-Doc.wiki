@@ -42,8 +42,6 @@ smartfly = {					-- **General variables**
 		plane_data_size = {...}, 	-- contains the size of some dataref arrays
 	},
 
-	C = {					-- **Constants (Lua doesn't have constants, so this is just a convention) **
-	},
 }
 ```
 
