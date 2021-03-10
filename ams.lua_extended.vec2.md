@@ -111,10 +111,10 @@ a = vec2.from_angle(math.pi/3)
 print("Original: "..a)
 
 a:rotate(-math.pi/3)
-print("Rotated: "..a)
+print(" Rotated: "..a)
 
 ---[RESULT]--------------------------------------------------->8----
 
 Original: vec2(0.5, 0.86602540378444)
-Rotated: vec2(1.0, 0.0)
+ Rotated: vec2(1.0, 0.0)
 ```
