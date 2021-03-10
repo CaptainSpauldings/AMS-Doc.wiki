@@ -65,3 +65,56 @@ Nothing.
 ### DEPENDANCIES
 
 None.
+
+## EXAMPLES
+
+```lua
+require('ams.lua_extended.vec2')
+
+a = vec2(12, 3)
+b = vec2( 2, 8)
+
+res_sum = a + b
+res_sub = a - b
+res_mul = a * b
+res_div = a / b
+
+print("Sum: "..res_sum)
+print("Sub: "..res_sum)
+print("Mul: "..res_sum)
+print("Div: "..res_sum)
+
+--8<---[RESULT]---------
+
+Sum: vec2(14, 11)
+Sub: vec2(10, -5)
+Mul: vec2(24, 24)
+Div: vec2(6.0, 0.375)
+```
+
+```lua
+require('ams.lua_extended.vec2')
+
+a = vec2(10, 5):mult(10):negate():rotate(math.pi):div(vec2(10,5))
+
+print("Res: "..a)
+
+--8<---[RESULT]---------
+
+Res: vec2(10.0, 10.0)
+```
+
+```lua
+require('ams.lua_extended.vec2')
+
+a = vec2.from_angle(math.pi/3)
+print("Original: "..a)
+
+a:rotate(-math.pi/3)
+print("Rotated: "..a)
+
+--8<---[RESULT]---------
+
+Original: vec2(0.5, 0.86602540378444)
+Rotated: vec2(1.0, 0.0)
+```
