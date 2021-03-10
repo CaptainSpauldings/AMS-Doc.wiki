@@ -84,7 +84,7 @@ print("Sub: "..res_sum)
 print("Mul: "..res_sum)
 print("Div: "..res_sum)
 
---8<---[RESULT]---------
+---[RESULT]--------------------------------------------------->8----
 
 Sum: vec2(14, 11)
 Sub: vec2(10, -5)
@@ -99,7 +99,7 @@ a = vec2(10, 5):mult(10):negate():rotate(math.pi):div(vec2(10,5))
 
 print("Res: "..a)
 
---8<---[RESULT]---------
+---[RESULT]--------------------------------------------------->8----
 
 Res: vec2(10.0, 10.0)
 ```
@@ -113,7 +113,7 @@ print("Original: "..a)
 a:rotate(-math.pi/3)
 print("Rotated: "..a)
 
---8<---[RESULT]---------
+---[RESULT]--------------------------------------------------->8----
 
 Original: vec2(0.5, 0.86602540378444)
 Rotated: vec2(1.0, 0.0)
