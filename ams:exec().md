@@ -32,7 +32,7 @@ It returns the pointer to the _task object_ created and the task's ID number in 
 | `<task>:resume()` | _method_ | Resumes the execution once paused |
 | `<task>:hi_priority()` | _method_ | Sets the process as 'hi-priority' |
 | `<task>:low_priority()` | _method_ | Sets the process as 'low-priority' |
-| `<task>:set_queue(queue)` | _method_ | Move the process to the give <queue> (see [kernel constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides)) |
+| `<task>:set_queue(queue)` | _method_ | Move the process to the given <queue> (see [kernel constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.core.kernel#provides)) |
 | `<task>:set_arg(el)` | _method_ | Sets the `arg` variable to <el> |
 | `<task>.arg` | _variable_ | Holds any kind of user value or array |
 
