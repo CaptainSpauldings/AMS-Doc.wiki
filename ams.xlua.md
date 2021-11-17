@@ -5,16 +5,16 @@ Each package is standalone and do not have any dependancy.
 
 ## USAGE
 
-`require('ams.lua_extended')`
+`require('ams.xlua')`
 
 ### PROVIDES
 
-* `ams.lua_extended.math` - Extended `math` package
-* `ams.lua_extended.strings` - Extended `string` package
-* `ams.lua_extended.table` - Extended `table` package
-* `ams.lua_extended.vec2` - 2D Vector package
-* `ams.lua_extended.constants` - Constants package
-* `ams.lua_extended.stack` - Stack package
+* `ams.xlua.math` - Extended `math` package
+* `ams.xlua.strings` - Extended `string` package
+* `ams.xlua.table` - Extended `table` package
+* `ams.xlua.Vec2D` - 2D Vector class
+* `ams.xlua.Const` - Constants class
+* `ams.xlua.stack` - Stack class
 
 ### RETURNS
 
