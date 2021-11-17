@@ -38,13 +38,13 @@
   * ams.SDK.menus
   * ams.SDK.processing
   * ams.SDK.graphics
-### [**ams.xlua**](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended)
-  * ams.lua_extended.math
-  * ams.lua_extended.strings
-  * ams.lua_extended.table
-  * [ams.lua_extended.vec2](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.vec2)
-  * [ams.lua_extended.constants](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.constants)
-  * [ams.lua_extended.stack](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.stack)
+### [**ams.xlua**](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.xlua)
+  * ams.xlua.math
+  * ams.xlua.strings
+  * ams.xlua.table
+  * [ams.xlua.Vec2D](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.vec2)
+  * [ams.xlua.Const](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.constants)
+  * [ams.xlua.Stack](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.stack)
 ### **ams.carillon**
   * ams.carillon.carillon
 ### **ams.utils**
