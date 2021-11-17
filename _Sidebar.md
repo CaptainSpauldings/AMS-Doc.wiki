@@ -44,7 +44,7 @@
   * ams.xlua.table
   * [ams.xlua.Vec2D](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.xlua.Vec2D)
   * [ams.xlua.Const](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.xlua.Const)
-  * [ams.xlua.Stack](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.lua_extended.stack)
+  * [ams.xlua.Stack](https://github.com/CaptainSpauldings/AMS-Doc/wiki/ams.xlua.Stack)
 ### **ams.carillon**
   * ams.carillon.carillon
 ### **ams.utils**
