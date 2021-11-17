@@ -4,22 +4,22 @@ Implements constants variables. Each key of the constants object can be written 
 
 ## USAGE
 
-`require('ams.lua_extended.constants')`
+`local Const = require('ams.xlua.Const')`
 
-Defines a global `constants` constructor.
+Defines a local `Const` constructor.
 
 ### PROVIDES
 
-* `constants(array)` - Creates a new constants object and returns it;
+* `Const([array])` - Creates a new constants object and returns it;
 
 ### CONSTANTS CLASS
 
 | | type | description |
 |-:|:-:|:-|
 | | | |
-| `<constants>:pairs()` | _iterator_ | Returns a key-value pair at each iteration |
+| `<ConstClass>:pairs()` | _iterator_ | Returns a key-value pair at each iteration |
 | | | |
-| `<constants>.<key>` | _write_once_ | The constant variable |
+| `<ConstClass>.<key>` | _write_once_ | The constant variable |
 
 
 ### RETURNS
