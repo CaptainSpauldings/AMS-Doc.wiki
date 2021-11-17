@@ -4,17 +4,17 @@ Implements the 2D vector class, providing the relative vector math.
 
 ## USAGE
 
-`require('ams.lua_extended.vec2')`
+`local Vec2D = require('ams.xlua.Vec2D')`
 
-Defines a global `vec2` constructor.
+Defines a global `Vec2D` constructor.
 
 ### PROVIDES
 
-* `vec2(x, y)` - Creates a new `vec2` object and returns it
-* `vec2.from_angle(ang, len)` - Creates a new `vec2` object based on the given angle in radians and length, and returns it
-* `vec2.copy(vec)` - Makes a copy of the given vector, and returns it
+* `Vec2D(x, y)` - Creates a new `Vec2D` object and returns it
+* `Vec2D.from_angle(ang, len)` - Creates a new `Vec2D` object based on the given angle in radians and length, and returns it
+* `Vec2D.copy(vec2d)` - Makes a copy of the given vector, and returns it
 
-### VEC2 CLASS
+### VEC2D CLASS
 
 | | type | description |
 |-:|:-:|:-|
@@ -69,10 +69,10 @@ None.
 ## EXAMPLES
 
 ```lua
-require('ams.lua_extended.vec2')
+Vec2D = require('ams.xlua.Vec2D')
 
-a = vec2(12, 3)
-b = vec2( 2, 8)
+a = Vec2D(12, 3)
+b = Vec2D( 2, 8)
 
 res_sum = a + b
 res_sub = a - b
@@ -86,28 +86,28 @@ print("Div: "..res_sum)
 
 ---[RESULT]--------------------------------------------------->8----
 
-Sum: vec2(14, 11)
-Sub: vec2(10, -5)
-Mul: vec2(24, 24)
-Div: vec2(6.0, 0.375)
+Sum: Vec2D(14, 11)
+Sub: Vec2D(10, -5)
+Mul: Vec2D(24, 24)
+Div: Vec2D(6.0, 0.375)
 ```
 
 ```lua
-require('ams.lua_extended.vec2')
+Vec2D = require('ams.xlua.Vec2D')
 
-a = vec2(10, 5):mult(10):negate():rotate(math.pi):div(vec2(10,5))
+a = Vec2D(10, 5):mult(10):negate():rotate(math.pi):div(Vec2D(10,5))
 
 print("Res: "..a)
 
 ---[RESULT]--------------------------------------------------->8----
 
-Res: vec2(10.0, 10.0)
+Res: Vec2D(10.0, 10.0)
 ```
 
 ```lua
-require('ams.lua_extended.vec2')
+Vec2D = require('ams.lua_extended.Vec2D')
 
-a = vec2.from_angle(math.pi/3)
+a = Vec2D.from_angle(math.pi/3)
 print("Original: "..a)
 
 a:rotate(-math.pi/3)
@@ -115,6 +115,6 @@ print(" Rotated: "..a)
 
 ---[RESULT]--------------------------------------------------->8----
 
-Original: vec2(0.5, 0.86602540378444)
- Rotated: vec2(1.0, 0.0)
+Original: Vec2D(0.5, 0.86602540378444)
+ Rotated: Vec2D(1.0, 0.0)
 ```
