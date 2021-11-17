@@ -6,7 +6,7 @@ Implements the 2D vector class, providing the relative vector math.
 
 `local Vec2D = require('ams.xlua.Vec2D')`
 
-Defines a global `Vec2D` constructor.
+Defines a local `Vec2D` constructor.
 
 ### PROVIDES
 
